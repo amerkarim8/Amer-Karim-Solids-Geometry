@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-solids",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solids geometry: volume and surface area of the cube, cuboid, cylinder, cone, sphere, pyramid and prism, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
